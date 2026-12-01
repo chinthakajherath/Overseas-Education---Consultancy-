@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cang Global Education | Overseas Education &amp; Visa Consultancy</title>
+  <meta
+    name="description"
+    content="Trusted overseas education and student visa consultancy for UK, Australia, New Zealand, Canada, Europe, Malaysia, Singapore, South Korea, and UAE. Book your free counseling session today."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Contact Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-left">
+        <span class="top-bar-item">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <a href="tel:+94112345678">+94 11 234 5678</a> / <a href="tel:+94771234567">+94 77 123 4567</a>
+        </span>
+        <span class="top-bar-item">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          <a href="mailto:admissions@cangglobal.com">admissions@cangglobal.com</a>
+        </span>
+      </div>
+      <div class="top-bar-right">
+        <span class="top-bar-badge">Mon – Sat: 9:00 AM – 6:00 PM</span>
+        <a href="#consultation" class="top-bar-cta">Free Eligibility Check &rarr;</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Cang Global Education Home">
+        <div class="brand-emblem">
+          <svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="44" height="44" rx="11" fill="url(#brandBlue)" />
+            <rect x="1" y="1" width="42" height="42" rx="10" stroke="url(#brandGold)" stroke-width="1.5" />
+            <path d="M22 9L34 15L22 21L10 15L22 9Z" fill="url(#brandGold)" />
+            <path d="M15 18.5V25.5C15 28 18.1 30.5 22 30.5C25.9 30.5 29 28 29 25.5V18.5" stroke="#F8E192" stroke-width="2" stroke-linecap="round" />
+            <circle cx="33" cy="23" r="1.8" fill="#F8E192" />
+            <path d="M33 15.5V22" stroke="#F8E192" stroke-width="1.6" stroke-linecap="round" />
+            <defs>
+              <linearGradient id="brandBlue" x1="0" y1="0" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#0A1D3E" />
+                <stop offset="1" stop-color="#194280" />
+              </linearGradient>
+              <linearGradient id="brandGold" x1="8" y1="8" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#F6D97E" />
+                <stop offset="0.5" stop-color="#D4AF37" />
+                <stop offset="1" stop-color="#A67E16" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">Cang Global</span>
+          <span class="brand-sub">Overseas Education Consultancy</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About Us</a>
+        <div class="nav-dropdown">
+          <a href="#destinations" class="nav-link nav-dropdown-trigger">
+            Destinations
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </a>
+          <div class="nav-dropdown-menu" id="navDestinationsMenu">
+            <!-- Populated dynamically with all 9 countries -->
+          </div>
+        </div>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#process" class="nav-link">Our Process</a>
+        <a href="#testimonials" class="nav-link">Success Stories</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#consultation" class="btn btn-gold btn-sm">Book Free Consultation</a>
+        <button
+          class="mobile-toggle"
+          id="mobileToggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <a href="#home" class="mobile-link">Home</a>
+        <a href="#about" class="mobile-link">About Us</a>
+        <a href="#destinations" class="mobile-link">Study Destinations (9 Countries)</a>
+        <a href="#services" class="mobile-link">Our Services</a>
+        <a href="#process" class="mobile-link">Application Process</a>
+        <a href="#testimonials" class="mobile-link">Success Stories</a>
+        <a href="#faq" class="mobile-link">FAQ</a>
+        <a href="#consultation" class="btn btn-gold btn-block">Book Free Consultation</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-pill">
+            <span class="gold-dot"></span>
+            Trusted Global Education &amp; Student Visa Advisors
+          </div>
+          <h1 class="hero-title">
+            Your Gateway to <span class="text-gold-gradient">World-Class</span> Overseas Education
+          </h1>
+          <p class="hero-subtitle">
+            Personalized career counseling, university admissions, scholarship guidance, and complete student visa &amp; accommodation support across <strong>9 premier global destinations</strong>.
+          </p>
+
+          <div class="hero-country-pills" aria-label="Featured Destinations">
+            <button type="button" class="country-chip" data-country="uk">UK</button>
+            <button type="button" class="country-chip" data-country="australia">Australia</button>
+            <button type="button" class="country-chip" data-country="new-zealand">New Zealand</button>
+            <button type="button" class="country-chip" data-country="canada">Canada</button>
+            <button type="button" class="country-chip" data-country="europe">Europe</button>
+            <button type="button" class="country-chip" data-country="malaysia">Malaysia</button>
+            <button type="button" class="country-chip" data-country="singapore">Singapore</button>
+            <button type="button" class="country-chip" data-country="south-korea">South Korea</button>
+            <button type="button" class="country-chip" data-country="uae">UAE</button>
+          </div>
+
+          <div class="hero-cta-group">
+            <a href="#consultation" class="btn btn-gold btn-lg">
+              Start Free Assessment
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="#destinations" class="btn btn-outline-light btn-lg">Explore 9 Destinations</a>
+          </div>
+
+          <div class="hero-trust-row">
+            <div class="trust-item">
+              <strong>98%</strong>
+              <span>Visa Success Focus</span>
+            </div>
+            <div class="trust-divider"></div>
+            <div class="trust-item">
+              <strong>150+</strong>
+              <span>Partner Universities</span>
+            </div>
+            <div class="trust-divider"></div>
+            <div class="trust-item">
+              <strong>0%</strong>
+              <span>Hidden Processing Fees</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-frame">
+            <img
+              src="assets/hero-students.jpg"
+              alt="International university students smiling on a prestigious campus"
+              class="hero-photo"
+              loading="eager"
+            />
+            <div class="hero-float-badge">
+              <div class="float-badge-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              </div>
+              <div>
+                <strong>2026 / 2027 Intakes Open</strong>
+                <span>Scholarships &amp; Offer Letters Available</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Country Finder Card -->
+          <form class="quick-finder" id="quickFinderForm">
+            <div class="quick-finder-header">
+              <span class="qf-eyebrow">Quick Pathway Finder</span>
+              <h2>Find Your Ideal Study Route</h2>
+            </div>
+            <div class="qf-grid">
+              <label class="qf-field">
+                <span>Preferred Destination</span>
+                <select id="qfCountry" required>
+                  <!-- Populated dynamically -->
+                </select>
+              </label>
+              <label class="qf-field">
+                <span>Study Level</span>
+                <select id="qfLevel" required>
+                  <option value="Foundation / Diploma">Foundation / Diploma</option>
+                  <option value="Bachelor's Degree" selected>Bachelor's Degree</option>
+                  <option value="Master's / Postgraduate">Master's / Postgraduate</option>
+                  <option value="PhD / Research">PhD / Research</option>
+                </select>
+              </label>
+              <button type="submit" class="btn btn-navy qf-submit">
+                View Country Guide
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Strip -->
+    <section class="stats-strip" aria-label="Consultancy Achievements">
+      <div class="container stats-grid">
+        <div class="stat-card">
+          <span class="stat-number" data-count="2500" data-suffix="+">2,500+</span>
+          <span class="stat-label">Students Guided Abroad</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number" data-count="9" data-suffix="">9</span>
+          <span class="stat-label">Premier Study Countries</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number" data-count="150" data-suffix="+">150+</span>
+          <span class="stat-label">Global University Partners</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number" data-count="98" data-suffix="%">98%</span>
+          <span class="stat-label">Visa Documentation Accuracy</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-media">
+          <div class="about-photo-wrap">
+            <img
+              src="assets/counseling.jpg"
+              alt="Education counselor guiding a student and family on overseas university applications"
+              class="about-photo"
+              loading="lazy"
+            />
+            <div class="about-experience-card">
+              <span class="exp-years">100%</span>
+              <span class="exp-text">Personalized One-on-One Counseling</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <span class="section-eyebrow">About Cang Global Education</span>
+          <h2 class="section-title">
+            Empowering Students With Honest, End-to-End Global Guidance
+          </h2>
+          <p class="section-lead">
+            Choosing the right country, university, and career pathway is one of the most important decisions of your life. Our experienced education and visa consultants work closely with students and parents to turn international academic aspirations into reality.
+          </p>
+          <p class="about-body">
+            From Foundation and Diploma programs to Bachelor's, Master's, and PhD degrees, we match your academic background and budget with top-ranked institutions across the UK, Australia, New Zealand, Canada, Europe, Malaysia, Singapore, South Korea, and the UAE.
+          </p>
+
+          <div class="about-pillars">
+            <div class="pillar-item">
+              <div class="pillar-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <div>
+                <h3>Transparent &amp; Ethical Advice</h3>
+                <p>Clear fee breakdowns, genuine university matches, and realistic visa assessments.</p>
+              </div>
+            </div>
+            <div class="pillar-item">
+              <div class="pillar-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              </div>
+              <div>
+                <h3>Support Beyond Departure</h3>
+                <p>Accommodation booking, pre-departure briefings, and continuous post-arrival assistance.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-actions">
+            <a href="#consultation" class="btn btn-navy">Meet Our Counselors</a>
+            <a href="#services" class="btn btn-outline-navy">Explore Our Services</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Study Destinations Section (All 9 Countries) -->
+    <section class="section destinations-section" id="destinations">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-eyebrow">Global Study Destinations</span>
+          <h2 class="section-title">Explore Top Countries to Study Abroad</h2>
+          <p class="section-subtitle">
+            Select any of our 9 specialized destinations below to view tuition ranges, intake dates, post-study work opportunities, and visa requirements.
+          </p>
+        </div>
+
+        <div class="region-filters" role="tablist" aria-label="Filter study destinations by region">
+          <button type="button" class="filter-btn active" data-region="all" role="tab" aria-selected="true">
+            All Destinations (9)
+          </button>
+          <button type="button" class="filter-btn" data-region="europe-uk" role="tab" aria-selected="false">
+            UK &amp; Europe
+          </button>
+          <button type="button" class="filter-btn" data-region="oceania" role="tab" aria-selected="false">
+            Australia &amp; New Zealand
+          </button>
+          <button type="button" class="filter-btn" data-region="north-america" role="tab" aria-selected="false">
+            North America (Canada)
+          </button>
+          <button type="button" class="filter-btn" data-region="asia-me" role="tab" aria-selected="false">
+            Asia &amp; UAE
+          </button>
+        </div>
+
+        <div class="destinations-grid" id="destinationsGrid">
+          <!-- Populated dynamically from data/destinations.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-header-center light">
+          <span class="section-eyebrow gold">Comprehensive Support</span>
+          <h2 class="section-title">End-to-End Student Services</h2>
+          <p class="section-subtitle">
+            Every step of your overseas study journey is managed by dedicated specialists—from career discovery to landing safely on campus.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>Education &amp; Career Consultation</h3>
+            <p>
+              Personalized 1-on-1 profile evaluation to align your academic qualifications, career goals, and financial plan with high-value courses across 9 countries.
+            </p>
+            <ul class="service-list">
+              <li>Foundation, Diploma, Degree &amp; Master's pathways</li>
+              <li>Course &amp; country comparison</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            </div>
+            <h3>University Admissions &amp; SOPs</h3>
+            <p>
+              Fast-tracked university applications with expert review of your Statement of Purpose (SOP), academic CV, references, and scholarship nominations.
+            </p>
+            <ul class="service-list">
+              <li>Direct institutional partner submissions</li>
+              <li>Offer letter &amp; scholarship tracking</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M15 8h2"/><path d="M15 12h2"/><path d="M7 16h10"/></svg>
+            </div>
+            <h3>Student Visa Assistance</h3>
+            <p>
+              Thorough financial documentation checks, visa file preparation, embassy appointment scheduling, and mock credibility interviews for maximum approval confidence.
+            </p>
+            <ul class="service-list">
+              <li>UKVI, Subclass 500, IRCC, Schengen, EMGS &amp; D-2</li>
+              <li>Dedicated visa compliance audit</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            </div>
+            <h3>IELTS, PTE &amp; Pathway Prep</h3>
+            <p>
+              Guidance on meeting English language benchmarks via IELTS, PTE, Duolingo, TOPIK, or Medium of Instruction (MOI) waivers where accepted.
+            </p>
+            <ul class="service-list">
+              <li>Test score mapping by country</li>
+              <li>Pre-sessional English options</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            </div>
+            <h3>Accommodation &amp; Travel</h3>
+            <p>
+              Assistance securing safe, comfortable, and budget-friendly university dormitories or verified private student housing before you board your flight.
+            </p>
+            <ul class="service-list">
+              <li>On-campus &amp; off-campus housing</li>
+              <li>Student airfare &amp; forex guidance</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <h3>Ongoing Post-Arrival Support</h3>
+            <p>
+              Our care continues after you arrive—helping with airport pickup coordination, local bank accounts, SIM cards, health cover, and settling into campus life.
+            </p>
+            <ul class="service-list">
+              <li>Pre-departure orientation sessions</li>
+              <li>Continuous check-ins during your degree</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5-Step Process Section -->
+    <section class="section process-section" id="process">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-eyebrow">How It Works</span>
+          <h2 class="section-title">Your 5-Step Journey to Studying Abroad</h2>
+          <p class="section-subtitle">
+            A clear, stress-free roadmap designed to take you from first inquiry to university orientation smoothly.
+          </p>
+        </div>
+
+        <div class="process-timeline">
+          <div class="process-step">
+            <div class="step-num">01</div>
+            <h3>Free Profile Assessment</h3>
+            <p>Share your academic records, preferred country, and budget for personalized course shortlisting.</p>
+          </div>
+          <div class="process-step">
+            <div class="step-num">02</div>
+            <h3>University Applications</h3>
+            <p>We polish your SOP &amp; CV, submit applications, and secure conditional or unconditional offers.</p>
+          </div>
+          <div class="process-step">
+            <div class="step-num">03</div>
+            <h3>Scholarships &amp; Acceptance</h3>
+            <p>Apply for merit bursaries, confirm your seat, and receive your CAS / CoE / LOA / e-VAL.</p>
+          </div>
+          <div class="process-step">
+            <div class="step-num">04</div>
+            <h3>Visa Filing &amp; Mock Prep</h3>
+            <p>Complete financial verification, submit your visa application, and practice credibility interviews.</p>
+          </div>
+          <div class="process-step">
+            <div class="step-num">05</div>
+            <h3>Accommodation &amp; Departure</h3>
+            <p>Lock in student housing, attend our pre-departure briefing, and fly with ongoing support.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scholarship & Pathway Spotlight Banner -->
+    <section class="scholarship-banner">
+      <div class="container scholarship-banner-inner">
+        <div class="scholarship-text">
+          <span class="section-eyebrow gold">2026 / 2027 Scholarships &amp; Fast-Track Pathways</span>
+          <h2>Unlock Up to 50% Merit Scholarships &amp; Affordable EU / Asian Tuition</h2>
+          <p>
+            Whether you are targeting Russell Group universities in the UK, Co-op programs in Canada, tuition-friendly European public campuses, or fast-track degrees in Malaysia, Singapore, South Korea &amp; UAE—we help maximize your financial aid.
+          </p>
+        </div>
+        <div class="scholarship-cta">
+          <a href="#consultation" class="btn btn-gold btn-lg">Check Scholarship Eligibility</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section testimonials-section" id="testimonials">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-eyebrow">Student Success Stories</span>
+          <h2 class="section-title">Trusted by Students &amp; Parents Worldwide</h2>
+          <p class="section-subtitle">
+            Real journeys from students placed across the UK, Australia, Canada, South Korea, Europe, and beyond.
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <div class="testimonial-top">
+              <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <span class="dest-tag">United Kingdom</span>
+            </div>
+            <p class="quote">
+              &ldquo;From shortlisting MSc Data Science courses in Manchester to my UKVI visa approval, the counselors checked every document carefully and helped me secure a £4,000 scholarship.&rdquo;
+            </p>
+            <div class="student-meta">
+              <div class="avatar">KP</div>
+              <div>
+                <strong>Kavindu Perera</strong>
+                <span>MSc Data Science &bull; UK</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-top">
+              <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <span class="dest-tag">Australia</span>
+            </div>
+            <p class="quote">
+              &ldquo;The Genuine Student statement guidance and financial checklist made my Australian Subclass 500 visa process completely stress-free. They even helped arrange my Melbourne housing.&rdquo;
+            </p>
+            <div class="student-meta">
+              <div class="avatar">NS</div>
+              <div>
+                <strong>Nethmi Silva</strong>
+                <span>Bachelor of Nursing &bull; Australia</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-top">
+              <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <span class="dest-tag">South Korea &amp; Europe</span>
+            </div>
+            <p class="quote">
+              &ldquo;I was unsure between Europe and South Korea for Engineering. Their transparent cost breakdown helped me choose a 50% scholarship track in Seoul with seamless D-2 visa filing.&rdquo;
+            </p>
+            <div class="student-meta">
+              <div class="avatar">DF</div>
+              <div>
+                <strong>Dilshan Fernando</strong>
+                <span>BEng Robotics &bull; South Korea</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section faq-section" id="faq">
+      <div class="container faq-layout">
+        <div class="faq-intro">
+          <span class="section-eyebrow">Frequently Asked Questions</span>
+          <h2 class="section-title">Everything You Need to Know Before Applying</h2>
+          <p class="section-lead">
+            Have questions about IELTS requirements, bank balances, part-time work rights, or study gaps? Here are answers to the questions students ask most often.
+          </p>
+          <a href="#consultation" class="btn btn-navy">Ask a Counselor Directly</a>
+        </div>
+
+        <div class="faq-list" id="faqList">
+          <div class="faq-item active">
+            <button type="button" class="faq-question" aria-expanded="true">
+              <span>Can I apply without IELTS or with a Medium of Instruction (MOI) letter?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Yes, selected universities in the UK, Europe, Malaysia, Singapore, and the UAE accept Medium of Instruction (MOI) letters, internal placement tests, or Duolingo/PTE scores. For Australia, New Zealand, and Canada, IELTS or PTE Academic is typically recommended for smoother visa processing.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>How early should I start my university and visa application?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                We recommend starting 4 to 8 months before your target intake (e.g., applying by March–May for September intakes, or August–October for January/February intakes). Destinations like Malaysia, Singapore, and the UAE can process faster within 4 to 8 weeks.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Can international students work part-time while studying?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Yes. Most major destinations—including the UK, Australia, New Zealand, Canada, Europe, and South Korea—allow eligible degree students to work part-time (typically around 20 hours/week or 48 hours/fortnight during term) and full-time during scheduled holiday breaks.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Do you help with accommodation and post-arrival settlement?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Absolutely. Just like full-service global consultancies, we assist with booking university dormitories or verified student residences, pre-departure briefings, airport arrival guidance, and ongoing support throughout your studies.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Which countries offer the most affordable tuition or scholarships?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Europe (especially public institutions in Germany and Central Europe), Malaysia, and South Korea offer highly affordable tuition and generous merit scholarships. The UK, Australia, Canada, New Zealand, Singapore, and the UAE also provide 15%–50% early-bird and academic merit bursaries.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Consultation & Contact Section -->
+    <section class="section consultation-section" id="consultation">
+      <div class="container consultation-grid">
+        <div class="consultation-info">
+          <span class="section-eyebrow gold">Book Your Free Session</span>
+          <h2 class="section-title">Start Your Overseas Education Journey Today</h2>
+          <p class="consultation-lead">
+            Speak with our qualified counselors in person or online via Zoom/WhatsApp. Receive a custom shortlist of universities, tuition estimates, and a visa checklist tailored to your profile.
+          </p>
+
+          <div class="contact-cards">
+            <div class="contact-card">
+              <div class="contact-card-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <strong>Head Office</strong>
+                <p>No. 120, Galle Road, Colombo 03 / Kandy Branch, Sri Lanka</p>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <strong>Hotline &amp; WhatsApp</strong>
+                <p>+94 11 234 5678 &bull; +94 77 123 4567</p>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </div>
+              <div>
+                <strong>Email Admissions</strong>
+                <p>admissions@cangglobal.com</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="consultation-form" id="consultationForm" novalidate>
+          <div class="form-header">
+            <h3>Free Student Assessment Form</h3>
+            <p>Fill out your details and an advisor will contact you within 24 hours.</p>
+          </div>
+
+          <div class="form-row">
+            <label class="form-field">
+              <span>Full Name *</span>
+              <input type="text" id="fullName" name="fullName" placeholder="e.g., Amaya Jayawardena" required />
+            </label>
+            <label class="form-field">
+              <span>Phone / WhatsApp *</span>
+              <input type="tel" id="phone" name="phone" placeholder="+94 7X XXX XXXX" required />
+            </label>
+          </div>
+
+          <div class="form-row">
+            <label class="form-field">
+              <span>Email Address *</span>
+              <input type="email" id="email" name="email" placeholder="student@example.com" required />
+            </label>
+            <label class="form-field">
+              <span>Preferred Study Destination *</span>
+              <select id="preferredCountry" name="preferredCountry" required>
+                <!-- Populated dynamically with all 9 countries -->
+              </select>
+            </label>
+          </div>
+
+          <div class="form-row">
+            <label class="form-field">
+              <span>Study Level *</span>
+              <select id="studyLevel" name="studyLevel" required>
+                <option value="Foundation / Diploma">Foundation / Diploma</option>
+                <option value="Bachelor's Degree" selected>Bachelor's Degree</option>
+                <option value="Master's / Postgraduate">Master's / Postgraduate</option>
+                <option value="PhD / Research">PhD / Research</option>
+              </select>
+            </label>
+            <label class="form-field">
+              <span>Preferred Intake</span>
+              <select id="intake" name="intake">
+                <option value="Upcoming Immediate Intake">Upcoming Immediate Intake</option>
+                <option value="January / February 2027">January / February 2027</option>
+                <option value="May / July 2027">May / July 2027</option>
+                <option value="September / October 2027">September / October 2027</option>
+              </select>
+            </label>
+          </div>
+
+          <label class="form-field">
+            <span>Academic Background / Questions (Optional)</span>
+            <textarea
+              id="message"
+              name="message"
+              rows="3"
+              placeholder="Share your O/L, A/L, or Degree results, IELTS score (if any), or preferred field of study..."
+            ></textarea>
+          </label>
+
+          <p class="form-error" id="formError" role="alert" hidden></p>
+
+          <button type="submit" class="btn btn-gold btn-lg btn-block">
+            Request Free Consultation
+          </button>
+          <p class="form-note">
+            100% confidential &bull; No consultation fee &bull; In-person &amp; online Zoom sessions available
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand brand-footer">
+          <div class="brand-emblem">
+            <svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect width="44" height="44" rx="11" fill="#0F2952" />
+              <rect x="1" y="1" width="42" height="42" rx="10" stroke="#D4AF37" stroke-width="1.5" />
+              <path d="M22 9L34 15L22 21L10 15L22 9Z" fill="#D4AF37" />
+              <path d="M15 18.5V25.5C15 28 18.1 30.5 22 30.5C25.9 30.5 29 28 29 25.5V18.5" stroke="#F8E192" stroke-width="2" stroke-linecap="round" />
+            </svg>
+          </div>
+          <div class="brand-text">
+            <span class="brand-name">Cang Global</span>
+            <span class="brand-sub">Overseas Education Consultancy</span>
+          </div>
+        </a>
+        <p class="footer-desc">
+          Dedicated to guiding students toward globally recognized degrees, scholarships, and smooth student visas across 9 premier destinations.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Study Destinations</h4>
+        <ul class="footer-links footer-countries" id="footerCountries">
+          <!-- Populated dynamically -->
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Our Services</a></li>
+          <li><a href="#process">Application Process</a></li>
+          <li><a href="#testimonials">Success Stories</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#consultation">Book Free Consultation</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Connect With Us</h4>
+        <ul class="footer-links">
+          <li>Colombo &amp; Kandy, Sri Lanka</li>
+          <li><a href="tel:+94112345678">+94 11 234 5678</a></li>
+          <li><a href="mailto:admissions@cangglobal.com">admissions@cangglobal.com</a></li>
+          <li>Mon – Sat: 9:00 AM – 6:00 PM</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>&copy; <span id="currentYear"></span> Cang Global Education Consultancy. All rights reserved.</span>
+        <span>Crafted in Royal Blue &amp; Gold</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Quick Consultation Button -->
+  <a href="#consultation" class="floating-cta" aria-label="Book Free Consultation">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+    <span>Free Counseling</span>
+  </a>
+
+  <!-- Interactive Country Guide Modal -->
+  <div class="modal-overlay" id="countryModal" role="dialog" aria-modal="true" aria-labelledby="modalCountryName" hidden>
+    <div class="modal-dialog country-modal-dialog">
+      <button type="button" class="modal-close" id="closeCountryModal" aria-label="Close country guide">&times;</button>
+
+      <div class="modal-country-tabs" id="modalCountryTabs" aria-label="Switch destination">
+        <!-- Populated dynamically for quick switching across all 9 countries -->
+      </div>
+
+      <div class="modal-body" id="countryModalBody">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Consultation Confirmation Modal -->
+  <div class="modal-overlay" id="confirmModal" role="dialog" aria-modal="true" aria-labelledby="confirmModalTitle" hidden>
+    <div class="modal-dialog confirm-modal-dialog">
+      <button type="button" class="modal-close" id="closeConfirmModal" aria-label="Close confirmation">&times;</button>
+      <div class="confirm-icon">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+      </div>
+      <h3 id="confirmModalTitle">Consultation Request Received!</h3>
+      <p id="confirmSummary" class="confirm-summary"></p>
+      <button type="button" class="btn btn-gold btn-block" id="confirmDoneBtn">Done</button>
+    </div>
+  </div>
+
+  <script src="data/destinations.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
